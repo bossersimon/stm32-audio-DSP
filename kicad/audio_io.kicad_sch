@@ -3929,7 +3929,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 161.29 125.73 270)
+		(at 161.29 125.73 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3940,7 +3940,7 @@
 		(fields_autoplaced yes)
 		(uuid "91af6f68-1207-41e0-8ed7-03a4585a851f")
 		(property "Reference" "C45"
-			(at 162.179 118.11 90)
+			(at 160.401 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3950,7 +3950,7 @@
 			)
 		)
 		(property "Value" "2u2"
-			(at 162.179 120.65 90)
+			(at 160.401 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3960,7 +3960,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_4x5.4"
-			(at 157.48 126.6952 0)
+			(at 165.1 124.7648 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
