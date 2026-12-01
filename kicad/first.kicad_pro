@@ -850,7 +850,7 @@
         "uuid": "580becc7-fa47-4b4d-a43e-4b9316967eb7"
       }
     ],
-    "used_designators": "Q1-8,U4-10,FID1-3,#FLG1-4,SW1,SW5-6,C24-65,CN1-2,J2-11,R4,R7,R14-71,RV1,FB3,Y2,#PWR1,#PWR3,#PWR17,#PWR20-25,#PWR30,#PWR42-83,AUDIO1",
+    "used_designators": "Q1-8,U4-10,FID1-3,#FLG1-4,SW1,SW5-6,C24-65,CN1-2,J2-11,R4,R7,R14-71,RV1,FB3,AUDIO1,Y2,#PWR1,#PWR3,#PWR17,#PWR20-25,#PWR30,#PWR42-83",
     "variants": []
   },
   "sheets": [
